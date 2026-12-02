@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Резидентские прокси: что это и когда они нужны компании</title>
+<meta name="description" content="Что такое резидентские прокси: чем адрес домашней сети отличается от серверного, как работают ротация и sticky, выбор города и оплата за трафик.">
+<link rel="canonical" href="https://proxyindex.pro/stati/chto-takoe-rezidentskie-proksi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Резидентские прокси: что это и когда они нужны компании">
+<meta property="og:description" content="Что такое резидентские прокси: чем адрес домашней сети отличается от серверного, как работают ротация и sticky, выбор города и оплата за трафик.">
+<meta property="og:url" content="https://proxyindex.pro/stati/chto-takoe-rezidentskie-proksi/">
+<meta property="og:locale" content="ru_RU">
+<meta property="article:published_time" content="2026-12-02">
+<meta property="article:modified_time" content="2026-12-02">
+<meta name="theme-color" content="#06130f">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:image" content="https://proxyindex.pro/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800&text=%D0%9F%D1%80%D0%BE%D0%BA%D1%81%D0%B8%D0%98%D0%BD%D0%B4%D0%B5%D0%BA%D1%81&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=08bf7ce54f">
+<link rel="alternate" type="application/rss+xml" title="ПроксиИндекс — статьи" href="/stati/rss.xml">
+<script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.__motion)document.documentElement.classList.add("no-motion")},3000)</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Что такое резидентские прокси и когда они нужны компании", "description": "Что такое резидентские прокси: чем адрес домашней сети отличается от серверного, как работают ротация и sticky, выбор города и оплата за трафик.", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "inLanguage": "ru", "url": "https://proxyindex.pro/stati/chto-takoe-rezidentskie-proksi/", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://proxyindex.pro/stati/chto-takoe-rezidentskie-proksi/"}, "author": {"@type": "Person", "name": "Сергей", "url": "https://proxyindex.pro/o-proekte/"}, "publisher": {"@type": "Organization", "name": "ПроксиИндекс", "url": "https://proxyindex.pro/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Резидентские прокси это что простыми словами?", "acceptedAnswer": {"@type": "Answer", "text": "Это прокси, у которых внешний адрес выдан интернет-провайдером домашнему абоненту. Сайт видит запрос как пришедший из обычной домашней сети в выбранной стране или городе, а не с сервера в дата-центре."}}, {"@type": "Question", "name": "Резидентные и резидентские прокси это одно и то же?", "acceptedAnswer": {"@type": "Answer", "text": "Да, сервисы используют оба слова для одного типа: адресов из сетей провайдеров домашнего интернета. Различия между сервисами лежат не в названии, а в условиях: выбор города и оператора, режимы ротации, срок sticky-сессии и модель оплаты."}}, {"@type": "Question", "name": "Для чего нужны резидентские прокси компании?", "acceptedAnswer": {"@type": "Answer", "text": "Их берут, когда для задачи важен город запроса и тип сети, а адрес может меняться. Примеры: съём позиций по регионам, мониторинг цен и наличия на площадках со строгой антибот-защитой, проверка рекламы и посадочных страниц по городам."}}, {"@type": "Question", "name": "Как работают резидентские прокси с ротацией?", "acceptedAnswer": {"@type": "Answer", "text": "Сервис меняет внешний IP на каждый запрос или по таймеру, который вы задаёте. Если нужно пройти несколько шагов с одного адреса, включают sticky-сессию. Её срок не жёсткий: сервисы оговаривают, что адрес может смениться раньше указанного времени."}}, {"@type": "Question", "name": "Как проверить, что прокси действительно резидентский?", "acceptedAnswer": {"@type": "Answer", "text": "Узнайте внешний IP через прокси, затем по открытому API RIPEstat найдите номер ASN этого адреса и владельца сети. Если владелец — провайдер домашнего интернета, адрес резидентский. Если хостинг или дата-центр, адрес серверный."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Рейтинг", "item": "https://proxyindex.pro/"}, {"@type": "ListItem", "position": 2, "name": "Статьи", "item": "https://proxyindex.pro/stati/"}, {"@type": "ListItem", "position": 3, "name": "Резидентские прокси: что это и когда они нужны компании", "item": "https://proxyindex.pro/stati/chto-takoe-rezidentskie-proksi/"}]}</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="/" aria-label="ПроксиИндекс — на главную"><img class="logo-mark" src="/logo-mark.svg" width="36" height="36" alt=""><span class="wm">ПроксиИндекс</span></a>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav class="menu" id="menu" aria-label="Разделы">
+      <a href="/">Рейтинг</a>
+      <details class="dd"><summary>По типам</summary><div class="dd-in"><a href="/reiting/rezidentskie-proksi/">Резидентские</a><a href="/reiting/mobilnye-proksi/">Мобильные</a><a href="/reiting/servernye-proksi-ipv4/">Серверные IPv4</a><a href="/reiting/ipv6-proksi/">IPv6</a><a href="/reiting/isp-proksi/">ISP</a><a href="/reiting/proksi-dlya-yurlic/">Для юрлиц</a></div></details>
+      <a href="/metodika/">Методика</a>
+      <a href="/stati/">Статьи</a>
+      <a href="/o-proekte/">Об авторе</a>
+      <a class="nav-cta" href="/otchet/">Отчёт PDF</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<nav class="crumbs" aria-label="Навигация"><a href="/">Рейтинг</a> / <a href="/stati/">Статьи</a> / <span>Резидентские прокси: что это и когда они нужны компании</span></nav>
+
+<div class="art-layout">
+<article class="art">
+<header class="hero sm art-head">
+  <p class="kicker">Статьи · объяснение</p>
+  <h1>Что такое резидентские прокси и когда они нужны компании</h1>
+  <p class="byline">Автор — <a href="/o-proekte/">Сергей</a> · опубликовано <time datetime="2026-12-02">2 декабря 2026</time></p>
+</header>
+<aside class="tldr" aria-labelledby="korotko"><h2 id="korotko">Коротко</h2><ul><li>Резидентские прокси выходят в интернет с адреса из сети домашнего интернет-провайдера, а не хостинга.</li><li>Принадлежность адреса видна по номеру автономной системы (ASN) и её владельцу в открытых данных.</li><li>Адрес меняется по правилу: ротация на каждый запрос или по таймеру, sticky-сессия держит IP на время серии шагов.</li><li>Город выбирают, потому что площадки, например Яндекс, могут определять местоположение посетителя по IP.</li><li>У процитированных сервисов оплата идёт за трафик; оплату по факту трафика подтвердили 12 из 30 сервисов рейтинга на 28 октября 2026.</li><li>Для постоянного адреса подходят ISP-прокси, для площадок без ограничений хватает серверных IPv4.</li></ul></aside>
+<nav class="toc" aria-label="Содержание"><p class="toc-h">Содержание</p><ol><li><a href="#chto-takoe-rezidentskie-proksi-prostymi-slovami">Что такое резидентские прокси простыми словами</a></li><li><a href="#chem-domashniy-adres-otlichaetsya-ot-servernogo">Чем домашний адрес отличается от серверного</a></li><li><a href="#kak-rabotayut-rotatsiya-i-sticky-sessii">Как работают ротация и sticky-сессии</a></li><li><a href="#zachem-vybirat-gorod-i-operatora">Зачем выбирать город и оператора</a></li><li><a href="#kak-oplachivayut-rezidentskie-proksi">Как оплачивают резидентские прокси</a></li><li><a href="#kogda-rezidentskie-nuzhny-a-kogda-hvatit-servernyh">Когда резидентские нужны, а когда хватит серверных</a></li><li><a href="#chto-pokazyvayut-dannye-reytinga-po-rezidentskim-proksi">Что показывают данные рейтинга по резидентским прокси</a></li><li><a href="#kak-proverit-rezidentskiy-adres-samomu">Как проверить резидентский адрес самому</a></li></ol></nav>
+<div class="art-body">
+<p>Резидентские прокси это прокси, у которых внешний IP-адрес принадлежит сети домашнего интернет-провайдера, а не хостингу в дата-центре. Сайт получает запрос с адреса обычной домашней сети в выбранной стране или городе. Компании берут их, когда для задачи важны город запроса и тип сети, а адрес может меняться.</p>
+<h2 id="chto-takoe-rezidentskie-proksi-prostymi-slovami">Что такое резидентские прокси простыми словами</h2>
+<p>Резидентский прокси передаёт ваш запрос дальше с адреса, который провайдер выдал домашнему абоненту. Площадка видит этот адрес и сеть, к которой он относится.</p>
+<p>Формулировки у сервисов похожи. На <a href="https://froxy.com/ru/residential-proxies" rel="nofollow noopener" target="_blank">странице резидентских прокси Froxy</a> сказано, что такая сеть «состоит из IP-адресов, которые выдают интернет-провайдеры (ISP)». В FAQ <a href="https://gonzoproxy.com/ru/residential-proxies" rel="nofollow noopener" target="_blank">GonzoProxy</a> ответ ещё короче: «Это IP домашних интернет-провайдеров».</p>
+<p>Слова «резидентные» и «резидентские» обозначают один тип: на странице Froxy встречаются оба. Сервисы, которые подтвердили этот тип на своём сайте, собраны в <a href="/reiting/rezidentskie-proksi/">рейтинге резидентских прокси</a>. В карточке каждого видны и остальные условия: выбор города, sticky-сессии, документы для юрлица.</p>
+<h2 id="chem-domashniy-adres-otlichaetsya-ot-servernogo">Чем домашний адрес отличается от серверного</h2>
+<p>Разница не в самом адресе, а в том, чья сеть его анонсирует. Каждый адрес входит в автономную систему, и по её номеру видно, кому принадлежит сеть: провайдеру домашнего интернета, оператору связи или хостингу.</p>
+<p>В <a href="https://www.rfc-editor.org/rfc/rfc1930.html" rel="nofollow noopener" target="_blank">RFC 1930</a> автономная система описана как группа IP-префиксов под управлением одного или нескольких операторов с единой политикой маршрутизации. У каждой такой системы есть глобально уникальный номер, ASN.</p>
+<p>Номер сети и её владельца может узнать кто угодно по открытым данным. Поэтому принадлежность серверного адреса к хостингу видна, даже если сервер стоит в нужном городе. Резидентский адрес числится за сетью провайдера, из которой выходят в интернет обычные квартиры и офисы.</p>
+<p>Как площадка использует эти сведения, решает она сама, поэтому разницу между типами для вашей площадки стоит проверять на пробном объёме.</p>
+<h2 id="kak-rabotayut-rotatsiya-i-sticky-sessii">Как работают ротация и sticky-сессии</h2>
+<p>У резидентских прокси из примеров ниже адрес не закреплён за вами, а меняется по правилу, которое вы задаёте. Ротация означает новый IP на каждый запрос или по таймеру. Sticky-сессия (один IP на время сессии) держит адрес, пока идёт серия связанных шагов.</p>
+<p>У сервисов эти режимы описаны так:</p>
+<ul>
+<li>в разделе API на странице GonzoProxy: «Новый IP на каждый запрос или один IP до 72 часов»;</li>
+<li>на странице <a href="https://proxywing.com/ru/proxies-residential" rel="nofollow noopener" target="_blank">резидентских прокси ProxyWing</a> время сохранения адреса задаётся до 1000 минут в тарифе Standard и до 7 дней в Premium;</li>
+<li>на странице <a href="https://proxys.io/ru/residential" rel="nofollow noopener" target="_blank">резидентских прокси Proxys.io</a> указана ротация по таймеру от 2 до 60 минут.</li>
+</ul>
+<p>Срок sticky-сессии у резидентских адресов не жёсткий. ProxyWing там же оговаривает, что фактическое сохранение IP зависит от доступности адреса в пуле. В FAQ GonzoProxy срок тоже дан как верхняя граница: «до 72 часов».</p>
+<p>Отсюда практическое правило. Если задача состоит из независимых запросов, например проверки цены по списку карточек, хватает ротации на каждый запрос. Если нужно пройти несколько страниц подряд, задайте sticky-сессию на время одного прохода и предусмотрите повтор, если адрес сменится раньше.</p>
+<h2 id="zachem-vybirat-gorod-i-operatora">Зачем выбирать город и оператора</h2>
+<p>Город нужен, потому что площадка может определять местоположение посетителя по IP. Так устроен Яндекс: в <a href="https://yandex.ru/support/common/yandex-settings/region-settings.html" rel="nofollow noopener" target="_blank">справке Яндекса о выборе города</a> сказано: «По умолчанию город, в котором находится подключенное к интернету устройство, определяется через IP-адрес этого устройства».</p>
+<p>Для задач компании это значит, что выдача, цены и наличие товара могут зависеть от города адреса. Съём позиций по регионам и проверка рекламы по городам без выбора города теряют смысл.</p>
+<p>Выбор оператора или ASN нужен реже. Он полезен, когда результат зависит от сети: например, вы проверяете, как ваш сайт открывается у абонентов конкретного провайдера. У сервисов эта настройка описана по-разному:</p>
+<ul>
+<li>на странице Froxy упомянут таргетинг «вплоть до уровня отдельных городов и даже интернет-провайдеров»;</li>
+<li>в FAQ GonzoProxy страну, регион, город и интернет-провайдера выбирают при создании прокси;</li>
+<li>в списке возможностей ProxyWing указан «Таргетинг по городу/ASN».</li>
+</ul>
+<p>Чем уже выборка, тем меньше адресов под неё подходит. Поэтому город и оператора задают только там, где без них задача не решается.</p>
+<h2 id="kak-oplachivayut-rezidentskie-proksi">Как оплачивают резидентские прокси</h2>
+<p>У четырёх сервисов, чьи страницы процитированы выше, резидентские прокси оплачивают за объём трафика, а не за число IP. Модели различаются тем, сгорает ли неизрасходованный трафик.</p>
+<p>У сервисов из рейтинга встречаются три варианта:</p>
+<ul>
+<li>оплата только за потраченный трафик: на странице GonzoProxy написано, что «баланс тратится только на трафик», а пакет «покупается один раз, подписка не нужна»;</li>
+<li>трафик без срока действия: в описании страницы ProxyWing указано «Оплата за ГБ, трафик без срока действия»;</li>
+<li>пакет на период с переносом остатка: на странице Froxy сказано, что неиспользованный трафик можно задействовать в следующем периоде.</li>
+</ul>
+<p>В рейтинге первый вариант засчитан как условие «оплата по факту трафика (pay-as-you-go)». Оно важно, если нагрузка неровная: в одном месяце большой сбор данных, в другом почти ничего.</p>
+<p>Объём трафика считают от своей задачи. Условный пример: вы проверяете 2 000 карточек товаров в день, 30 дней в месяц. Это 2 000 × 30 = 60 000 загрузок страниц. Умножьте число загрузок на вес страницы, который вы замерили на своей площадке, и получите месячный объём для сравнения тарифов.</p>
+<h2 id="kogda-rezidentskie-nuzhny-a-kogda-hvatit-servernyh">Когда резидентские нужны, а когда хватит серверных</h2>
+<p>Резидентские нужны там, где важны город и домашняя сеть, а постоянный адрес не требуется. Если задача работает с одного адреса неделями или площадка не ограничивает серверные сети, они избыточны.</p>
+<p>Ниже соотношение задач и типов, без данных рейтинга. Это ориентир для первой проверки, а не правило.</p>
+<div class="tbl-wrap">
+<table>
+<thead>
+<tr>
+<th>Задача</th>
+<th>Тип для первой проверки</th>
+<th>Что сверить у сервиса</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Съём позиций по городам</td>
+<td>резидентские или серверные с выбором города</td>
+<td>есть ли нужные города</td>
+</tr>
+<tr>
+<td>Цены и наличие на площадке со строгой антибот-защитой</td>
+<td>резидентские с ротацией</td>
+<td>ротация на каждый запрос, оплата за трафик</td>
+</tr>
+<tr>
+<td>Несколько шагов подряд с одного адреса</td>
+<td>резидентские со sticky-сессиями</td>
+<td>срок sticky и что будет при смене IP</td>
+</tr>
+<tr>
+<td>Тест своего сайта с постоянного адреса</td>
+<td>ISP (статические резидентские)</td>
+<td>срок аренды IP</td>
+</tr>
+<tr>
+<td>Проверка у абонентов мобильной связи</td>
+<td>мобильные</td>
+<td>выбор оператора</td>
+</tr>
+<tr>
+<td>Выгрузка открытых данных без ограничений площадки</td>
+<td>серверные IPv4</td>
+<td>цена за IP и скорость в вашем тесте</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Серверные адреса удобны своей стабильностью и оплатой за IP: сравнить их можно в <a href="/reiting/servernye-proksi-ipv4/">рейтинге серверных прокси IPv4</a>. Если нужен домашний тип сети, но адрес должен держаться весь срок аренды, смотрите <a href="/reiting/isp-proksi/">рейтинг ISP-прокси</a>, а разницу между этими типами я разобрал в статье <a href="/stati/isp-proksi-chto-eto/">о том, что такое ISP-прокси</a>. Для задач по мобильным сетям есть <a href="/reiting/mobilnye-proksi/">рейтинг мобильных прокси</a>.</p>
+<h2 id="chto-pokazyvayut-dannye-reytinga-po-rezidentskim-proksi">Что показывают данные рейтинга по резидентским прокси</h2>
+<p>Резидентский тип на своём сайте подтвердили 23 из 30 сервисов рейтинга, 6 прямо пишут, что его нет, у 1 не нашли ни да, ни нет. Это данные на 28 октября 2026.</p>
+<p>Связанные условия по всем 30 сервисам на ту же дату:</p>
+<div class="tbl-wrap">
+<table>
+<thead>
+<tr>
+<th>Условие</th>
+<th>Подтвердили</th>
+<th>Прямо пишут «нет»</th>
+<th>Не нашли</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Резидентские прокси</td>
+<td>23 из 30</td>
+<td>6</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Выбор города</td>
+<td>26 из 30</td>
+<td>3</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Выбор оператора или ASN</td>
+<td>21 из 30</td>
+<td>3</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Сессии с постоянным IP (sticky)</td>
+<td>25 из 30</td>
+<td>2</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Оплата по факту трафика (pay-as-you-go)</td>
+<td>12 из 30</td>
+<td>13</td>
+<td>5</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Оплата по факту трафика встречается реже всего: 12 из 30, меньше половины. Остальные три условия подтвердили больше двух третей сервисов.</p>
+<p>Первые 10 по месту в рейтинге среди тех, кто подтвердил резидентские прокси:</p>
+<div class="tbl-wrap">
+<table>
+<thead>
+<tr>
+<th>Место</th>
+<th>Сервис</th>
+<th>Город</th>
+<th>Оператор/ASN</th>
+<th>Sticky</th>
+<th>Pay-as-you-go</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="/servis/proxy-market/">Proxy.Market</a></td>
+<td>да</td>
+<td>да</td>
+<td>да</td>
+<td>да</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="/servis/mobileproxy-space/">MobileProxy.Space</a></td>
+<td>да</td>
+<td>да</td>
+<td>да</td>
+<td>нет</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="/servis/proxeon-net/">Proxeon</a></td>
+<td>да</td>
+<td>да</td>
+<td>да</td>
+<td>нет</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="/servis/proxymania-su/">ProxyMania</a></td>
+<td>да</td>
+<td>да</td>
+<td>да</td>
+<td>да</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="/servis/proxy-seller-com/">Proxy-Seller</a></td>
+<td>да</td>
+<td>да</td>
+<td>да</td>
+<td>нет</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="/servis/proxy-store-com/">Proxy-Store</a></td>
+<td>да</td>
+<td>не нашли</td>
+<td>да</td>
+<td>нет</td>
+</tr>
+<tr>
+<td>8</td>
+<td><a href="/servis/geonix-com/">Geonix</a></td>
+<td>да</td>
+<td>да</td>
+<td>да</td>
+<td>да</td>
+</tr>
+<tr>
+<td>9</td>
+<td><a href="/servis/arendaproxy-ru/">Arendaproxy</a></td>
+<td>не нашли</td>
+<td>не нашли</td>
+<td>не нашли</td>
+<td>нет</td>
+</tr>
+<tr>
+<td>13</td>
+<td><a href="/servis/asocks-com/">ASocks</a></td>
+<td>да</td>
+<td>да</td>
+<td>да</td>
+<td>да</td>
+</tr>
+<tr>
+<td>14</td>
+<td><a href="/servis/gonzoproxy-com/">GonzoProxy</a></td>
+<td>да</td>
+<td>да</td>
+<td>да</td>
+<td>да</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>«Да» значит, что условие написано на сайте сервиса. «Нет» значит, что сервис прямо пишет об отсутствии. «Не нашли» значит, что на сайте сервиса не нашли ни да, ни нет. Условия засчитаны по сервису в целом, поэтому выбор города или sticky могут относиться к другому типу прокси того же сервиса. Полный список из 23 сервисов есть в рейтинге резидентских прокси.</p>
+<p>Наличие условия не говорит о качестве. Скорость и долю успешных запросов рейтинг пока не измеряет, это описано в <a href="/metodika/">методике рейтинга</a>.</p>
+<h2 id="kak-proverit-rezidentskiy-adres-samomu">Как проверить резидентский адрес самому</h2>
+<p>Проверка занимает несколько минут: узнать внешний IP прокси, найти его сеть и владельца сети. Для этого хватит curl и открытого API RIPEstat.</p>
+<h3 id="shag-1-poluchite-vneshniy-ip-cherez-proksi">Шаг 1. Получите внешний IP через прокси</h3>
+<p>Подключитесь через прокси и откройте любую страницу, которая показывает ваш IP. В <a href="https://curl.se/docs/manpage.html" rel="nofollow noopener" target="_blank">документации curl</a> сказано, что прокси задаёт опция <code>-x</code> (<code>--proxy</code>), строку прокси можно указать с префиксом протокола, например <code>socks5://</code>, а логин и пароль для прокси задаёт опция <code>-U</code> (<code>--proxy-user</code>).</p>
+<h3 id="shag-2-naydite-set-adresa">Шаг 2. Найдите сеть адреса</h3>
+<p>Запрос к <a href="https://stat.ripe.net/docs/data-api/api-endpoints/network-info" rel="nofollow noopener" target="_blank">методу Network Info в RIPEstat</a> возвращает префикс, в который входит IP, и номер ASN, который этот префикс анонсирует. Формат запроса: <code>https://stat.ripe.net/data/network-info/data.json?resource=</code> и ваш IP в конце.</p>
+<h3 id="shag-3-uznayte-vladeltsa-seti">Шаг 3. Узнайте владельца сети</h3>
+<p>Метод <a href="https://stat.ripe.net/docs/data-api/api-endpoints/as-overview" rel="nofollow noopener" target="_blank">AS Overview</a> по номеру ASN показывает поле holder, то есть название владельца сети. Если там провайдер домашнего интернета, адрес резидентский. Если хостинг или дата-центр, перед вами серверный адрес.</p>
+<h3 id="shag-4-sverte-gorod-i-smenu-adresa">Шаг 4. Сверьте город и смену адреса</h3>
+<p>Повторите шаг 1 несколько раз с настройками ротации и sticky, которые указал сервис. Сравните, меняется ли IP так, как обещано, и совпадает ли город с выбранным. Если сеть или город не совпадают, это повод уточнить у поддержки сервиса до покупки большого объёма.</p>
+</div>
+<section class="faq"><h2>Вопросы и ответы</h2><details class='qa'><summary>Резидентские прокси это что простыми словами?</summary><div>Это прокси, у которых внешний адрес выдан интернет-провайдером домашнему абоненту. Сайт видит запрос как пришедший из обычной домашней сети в выбранной стране или городе, а не с сервера в дата-центре.</div></details><details class='qa'><summary>Резидентные и резидентские прокси это одно и то же?</summary><div>Да, сервисы используют оба слова для одного типа: адресов из сетей провайдеров домашнего интернета. Различия между сервисами лежат не в названии, а в условиях: выбор города и оператора, режимы ротации, срок sticky-сессии и модель оплаты.</div></details><details class='qa'><summary>Для чего нужны резидентские прокси компании?</summary><div>Их берут, когда для задачи важен город запроса и тип сети, а адрес может меняться. Примеры: съём позиций по регионам, мониторинг цен и наличия на площадках со строгой антибот-защитой, проверка рекламы и посадочных страниц по городам.</div></details><details class='qa'><summary>Как работают резидентские прокси с ротацией?</summary><div>Сервис меняет внешний IP на каждый запрос или по таймеру, который вы задаёте. Если нужно пройти несколько шагов с одного адреса, включают sticky-сессию. Её срок не жёсткий: сервисы оговаривают, что адрес может смениться раньше указанного времени.</div></details><details class='qa'><summary>Как проверить, что прокси действительно резидентский?</summary><div>Узнайте внешний IP через прокси, затем по открытому API RIPEstat найдите номер ASN этого адреса и владельца сети. Если владелец — провайдер домашнего интернета, адрес резидентский. Если хостинг или дата-центр, адрес серверный.</div></details></section>
+<section class="art-src"><h2>Источники</h2><ol><li><a href="https://froxy.com/ru/residential-proxies" rel="nofollow noopener" target="_blank">Froxy: резидентские прокси</a> <span>— froxy.com · дата обращения: 2 декабря 2026</span></li><li><a href="https://gonzoproxy.com/ru/residential-proxies" rel="nofollow noopener" target="_blank">GonzoProxy: резидентские прокси, FAQ и оплата</a> <span>— gonzoproxy.com · дата обращения: 2 декабря 2026</span></li><li><a href="https://proxywing.com/ru/proxies-residential" rel="nofollow noopener" target="_blank">ProxyWing: резидентские прокси</a> <span>— proxywing.com · дата обращения: 2 декабря 2026</span></li><li><a href="https://proxys.io/ru/residential" rel="nofollow noopener" target="_blank">Proxys.io: резидентские прокси</a> <span>— proxys.io · дата обращения: 2 декабря 2026</span></li><li><a href="https://www.rfc-editor.org/rfc/rfc1930.html" rel="nofollow noopener" target="_blank">RFC Editor: RFC 1930, Guidelines for creation, selection, and registration of an Autonomous System</a> <span>— rfc-editor.org · дата обращения: 2 декабря 2026</span></li><li><a href="https://yandex.ru/support/common/yandex-settings/region-settings.html" rel="nofollow noopener" target="_blank">Яндекс: справка, выбор города</a> <span>— yandex.ru · дата обращения: 2 декабря 2026</span></li><li><a href="https://curl.se/docs/manpage.html" rel="nofollow noopener" target="_blank">curl: справочное руководство (man page)</a> <span>— curl.se · дата обращения: 2 декабря 2026</span></li><li><a href="https://stat.ripe.net/docs/data-api/api-endpoints/network-info" rel="nofollow noopener" target="_blank">RIPE NCC: RIPEstat Data API, Network Info</a> <span>— stat.ripe.net · дата обращения: 2 декабря 2026</span></li><li><a href="https://stat.ripe.net/docs/data-api/api-endpoints/as-overview" rel="nofollow noopener" target="_blank">RIPE NCC: RIPEstat Data API, AS Overview</a> <span>— stat.ripe.net · дата обращения: 2 декабря 2026</span></li></ol></section>
+<section class="art-rel"><h2>Ещё по теме</h2><div class="art-list"><a class="art-card" href="/stati/isp-proksi-chto-eto/"><span class="art-meta">объяснение · 18 ноября 2026</span><b>Что такое ISP прокси и чем они отличаются от резидентских</b><span>Что такое ISP прокси: адрес из сети провайдера на сервере, отличия от резидентских и серверных IPv4, проверка ASN по RIPE и данные о 30 сервисах.</span></a><a class="art-card" href="/stati/tipy-proksi-dlya-biznesa/"><span class="art-meta">сравнение · 30 ноября 2026</span><b>Типы прокси: какой нужен компании под задачу</b><span>Шесть типов прокси в одной таблице: откуда адрес, постоянен ли он, как сервисы берут оплату и для каких задач компании подходит каждый тип.</span></a><a class="art-card" href="/stati/proksi-dlya-parsinga/"><span class="art-meta">гайд · 16 ноября 2026</span><b>Прокси для парсинга: какой тип выбрать под задачу</b><span>Какие прокси нужны для парсинга: серверные, ротационные или резидентские, ротация и sticky, оплата за трафик, scraping API и данные о 30 сервисах.</span></a></div></section>
+<aside class="art-cta"><b>Сравните сервисы по проверяемым условиям</b><p>В открытом рейтинге — 30 прокси-сервисов для бизнеса и 23 условия: оплата по счёту, ЭДО, гарантии, типы прокси, API. Каждый факт — со ссылкой на сайт сервиса и датой проверки.</p><p><a class="btn" href="/">Открыть рейтинг</a> <a class="btn ghost" href="/metodika/">Как считаем баллы</a></p></aside>
+</article>
+<aside class="art-side"><nav class="toc toc-side" aria-label="Содержание"><p class="toc-h">Содержание</p><ol><li><a href="#chto-takoe-rezidentskie-proksi-prostymi-slovami">Что такое резидентские прокси простыми словами</a></li><li><a href="#chem-domashniy-adres-otlichaetsya-ot-servernogo">Чем домашний адрес отличается от серверного</a></li><li><a href="#kak-rabotayut-rotatsiya-i-sticky-sessii">Как работают ротация и sticky-сессии</a></li><li><a href="#zachem-vybirat-gorod-i-operatora">Зачем выбирать город и оператора</a></li><li><a href="#kak-oplachivayut-rezidentskie-proksi">Как оплачивают резидентские прокси</a></li><li><a href="#kogda-rezidentskie-nuzhny-a-kogda-hvatit-servernyh">Когда резидентские нужны, а когда хватит серверных</a></li><li><a href="#chto-pokazyvayut-dannye-reytinga-po-rezidentskim-proksi">Что показывают данные рейтинга по резидентским прокси</a></li><li><a href="#kak-proverit-rezidentskiy-adres-samomu">Как проверить резидентский адрес самому</a></li></ol></nav><div class="side-box"><p class="toc-h">Первая пятёрка рейтинга</p><ol class="side-top"><li><span class="rk rk1">1</span><a href="/servis/proxy-market/">Proxy.Market</a><b>97</b></li><li><span class="rk rk2">2</span><a href="/servis/mobileproxy-space/">MobileProxy.Space</a><b>83</b></li><li><span class="rk rk3">3</span><a href="/servis/proxeon-net/">Proxeon</a><b>83</b></li><li><span class="rk">4</span><a href="/servis/proxymania-su/">ProxyMania</a><b>83</b></li><li><span class="rk">5</span><a href="/servis/papaproxy-net/">PapaProxy</a><b>78</b></li></ol><a href="/">Все 30 сервисов →</a></div><a class="side-box side-pdf" href="/otchet/"><b>Отчёт в PDF</b><span>Рейтинг, карточки и методика одним файлом</span></a></aside>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <div class="logo small"><img class="logo-mark" src="/logo-mark.svg" width="44" height="44" alt=""><span><span class="wm">ПроксиИндекс</span><small class="tagline">Рейтинг прокси для бизнеса</small></span></div>
+      <p>Открытый рейтинг прокси-сервисов для бизнеса в России. Каждый балл — факт с сайта сервиса со ссылкой и датой проверки.</p>
+      <p class="muted">Личный проект, автор — Сергей. <a href="/o-proekte/">Об авторе</a> · обновлено 2 декабря 2026.</p>
+    </div>
+    <div class="foot-links">
+      <a href="/metodika/">Методика</a>
+      <a href="/o-proekte/">Об авторе</a>
+      <a href="/o-proekte/#ispravit">Исправить данные о сервисе</a>
+      <a href="/sitemap.xml">Карта сайта</a>
+    </div>
+  </div>
+</footer>
+<script src="/app.js?v=fd2eb3a0dc" defer></script>
+
+</body>
+</html>
