@@ -5,8 +5,226 @@
 <link>https://proxyindex.pro/stati/</link>
 <description>Гайды, инструкции и сравнения прокси-сервисов для компаний: данные открытого рейтинга и первоисточники.</description>
 <language>ru</language>
-<lastBuildDate>Fri, 11 Dec 2026 09:00:00 +0300</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 09:00:00 +0300</lastBuildDate>
 <atom:link href="https://proxyindex.pro/stati/rss.xml" rel="self" type="application/rss+xml"/>
+<item>
+  <title>HTTP или SOCKS5: какой протокол прокси выбрать</title>
+  <link>https://proxyindex.pro/stati/http-ili-socks5/</link>
+  <guid isPermaLink="true">https://proxyindex.pro/stati/http-ili-socks5/</guid>
+  <pubDate>Mon, 14 Dec 2026 09:00:00 +0300</pubDate>
+  <dc:creator>Сергей</dc:creator>
+  <category>сравнение</category>
+  <description>Чем SOCKS5 отличается от HTTP-прокси по RFC, как работает CONNECT для HTTPS, что такое socks5h и когда протокол не важен для задач компании.</description>
+  <content:encoded><![CDATA[<ul><li>Протокол выбирают по программе: для веб-задач хватает HTTP-прокси, SOCKS5 рассчитан и на программы, которые работают не по HTTP.</li><li>HTTP-прокси пропускает HTTPS-сайты через метод CONNECT и содержимое страниц не видит.</li><li>При SOCKS5 схема socks5h отдаёт разрешение имени сайта прокси, схема socks5 оставляет его вашему компьютеру.</li><li>Логин и пароль в SOCKS5 по RFC 1929 передаются открытым текстом.</li><li>SOCKS5 на 28 октября 2026 подтвердили все 30 сервисов рейтинга, API управления прокси подтвердили 27 из 30.</li></ul><p>Выбирать между прокси HTTP или SOCKS5 стоит по программе, которая будет ходить через прокси. Для сбора страниц, съёма позиций и проверки сайтов в браузере хватает HTTP-прокси, а SOCKS5 рассчитан и на программы, которые работают не по HTTP. Протокол SOCKS5 подтвердили все 30 сервисов рейтинга ПроксиИндекса, так что наличие протокола выбор не сужает.</p>
+<h2 id="kakoy-protokol-vybrat-pod-vashu-zadachu">Какой протокол выбрать под вашу задачу</h2>
+<p>Короткий ответ зависит от того, на каком протоколе говорит ваша программа и кто должен узнавать адрес сайта. Тип прокси (серверные, резидентские, мобильные) выбирают отдельно, протокол к нему не привязан. Сравнить сервисы по типу можно в <a href="https://proxyindex.pro/reiting/servernye-proksi-ipv4/">рейтинге серверных прокси IPv4</a> и в <a href="https://proxyindex.pro/">общем рейтинге 30 сервисов</a>.</p>
+<p>Таблица ниже сводит решение к задаче. Она собрана по стандартам и документации инструментов, ссылки на них есть в следующих разделах.</p>
+<div class="tbl-wrap">
+<table>
+<thead>
+<tr>
+<th>Ваша задача</th>
+<th>Протокол</th>
+<th>Почему</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Сбор страниц сайтов и маркетплейсов</td>
+<td>HTTP или SOCKS5</td>
+<td>обе схемы работают с HTTPS-сайтами</td>
+</tr>
+<tr>
+<td>Съём позиций по регионам</td>
+<td>HTTP или SOCKS5 с socks5h</td>
+<td>адрес сайта узнаёт прокси, а не ваш компьютер</td>
+</tr>
+<tr>
+<td>Скрипт на Python с requests</td>
+<td>HTTP или SOCKS5</td>
+<td>для SOCKS нужен пакет <code>requests[socks]</code></td>
+</tr>
+<tr>
+<td>Программа работает не по HTTP</td>
+<td>SOCKS5</td>
+<td>RFC 1928 рассчитан на любой протокол поверх TCP</td>
+</tr>
+<tr>
+<td>Проверка своего сайта из другого региона</td>
+<td>HTTP</td>
+<td>браузеру и curl хватает HTTP-прокси</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="chem-socks5-otlichaetsya-ot-http-proksi-po-standartam">Чем SOCKS5 отличается от HTTP-прокси по стандартам</h2>
+<p>Главное различие в уровне: HTTP-прокси разбирает HTTP-запросы, а SOCKS5 пересылает соединение, не вникая в его содержимое. В <a href="https://www.rfc-editor.org/rfc/rfc9110.html" rel="nofollow noopener" target="_blank">RFC 9110</a> прокси определён как посредник для пересылки сообщений, которого выбирает клиент, обычно через локальные настройки.</p>
+<p>SOCKS5 описан в <a href="https://www.rfc-editor.org/rfc/rfc1928.html" rel="nofollow noopener" target="_blank">RFC 1928</a>. Стандарт называет SOCKS прослойкой между прикладным и транспортным уровнем. Поэтому SOCKS5 подходит программе на любом протоколе поверх TCP, не только браузеру.</p>
+<p>По тому же RFC 1928, пятая версия добавила к SOCKS4 три вещи:</p>
+<ul>
+<li>передачу UDP;</li>
+<li>схемы проверки подлинности, в том числе логин и пароль;</li>
+<li>адресацию по доменному имени и по адресам IPv6.</li>
+</ul>
+<p>Различия по пунктам сведены в таблицу. Она составлена по RFC 9110, RFC 1928 и RFC 1929, подробности о каждом пункте даны ниже.</p>
+<div class="tbl-wrap">
+<table>
+<thead>
+<tr>
+<th>Пункт</th>
+<th>HTTP-прокси</th>
+<th>SOCKS5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Что пересылает</td>
+<td>сообщения HTTP и туннели CONNECT</td>
+<td>соединение любой программы поверх TCP</td>
+</tr>
+<tr>
+<td>HTTPS-сайты</td>
+<td>через туннель CONNECT</td>
+<td>соединение пересылается как есть</td>
+</tr>
+<tr>
+<td>Адрес сайта по имени</td>
+<td>имя получает прокси</td>
+<td>по выбору: ваш компьютер или прокси</td>
+</tr>
+<tr>
+<td>UDP</td>
+<td>в базовом HTTP по RFC 9110 не описан</td>
+<td>описан в RFC 1928</td>
+</tr>
+<tr>
+<td>Логин и пароль</td>
+<td>код 407 и заголовок Proxy-Authorization</td>
+<td>отдельный обмен по RFC 1929</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Для веб-задач из этого списка важнее всего адресация по имени: от неё зависит, где определяется адрес сайта. Поддержку UDP на стороне конкретного сервиса проверяйте в его документации: стандарт её описывает, но не обязывает сервис её давать.</p>
+<h2 id="kak-http-proksi-rabotaet-s-https-saytami">Как HTTP-прокси работает с HTTPS-сайтами</h2>
+<p>HTTP-прокси пропускает HTTPS через метод CONNECT, и содержимое страниц прокси при этом не видит.</p>
+<p>В разделе о CONNECT в RFC 9110 сказано: клиент просит посредника открыть туннель к серверу сайта. После ответа с кодом 2xx прокси переходит в режим туннеля и просто пересылает данные в обе стороны.</p>
+<p>Внутри туннеля клиент и сайт договариваются о TLS напрямую. В <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods/CONNECT" rel="nofollow noopener" target="_blank">справке MDN о методе CONNECT</a> это описано как способ установить HTTPS-соединение с сайтом через прокси. В запросе CONNECT прокси получает только имя сервера и порт, например <code>server.example.com:443</code>.</p>
+<p>Отсюда путаница со словом <strong>HTTPS-прокси</strong>. Им называют и HTTP-прокси с поддержкой CONNECT, и отдельный режим, где шифруется соединение с самим прокси. В <a href="https://curl.se/docs/manpage.html" rel="nofollow noopener" target="_blank">документации curl</a> у второго режима есть свой префикс <code>https://</code>. Если сервис пишет «HTTPS-прокси», уточните у него, какой из двух вариантов имеется в виду.</p>
+<h2 id="kto-uznaet-adres-sayta-socks5-i-socks5h">Кто узнаёт адрес сайта: socks5 и socks5h</h2>
+<p>При SOCKS5 адрес сайта по имени может узнавать ваш компьютер или сам прокси, и это задаёт схема подключения. RFC 1928 разрешает клиенту передать прокси полное доменное имя вместо IP-адреса. Пользоваться этим или нет, решает программа.</p>
+<p>В документации curl сказано, что опция <code>--socks5</code> использует SOCKS5-прокси, но имя сайта разрешается локально. Опция <code>--socks5-hostname</code> оставляет это прокси. Префиксы <code>socks5://</code> и <code>socks5h://</code> в адресе прокси работают так же. В <a href="https://requests.readthedocs.io/en/latest/user/advanced/" rel="nofollow noopener" target="_blank">документации requests</a> правило то же: со схемой <code>socks5</code> DNS-запрос делает клиент, а со схемой <code>socks5h</code> его выполняет прокси-сервер.</p>
+<p>Для региональных задач эта разница заметна. Со схемой <code>socks5</code> IP-адрес сайта выберет ваш DNS-сервер, а не сеть прокси. HTTP-прокси такой развилки не имеет: в запросе CONNECT он получает имя сервера и соединяется с ним сам.</p>
+<h2 id="login-i-parol-v-dvuh-protokolah">Логин и пароль в двух протоколах</h2>
+<p>Оба протокола умеют спрашивать логин и пароль, но делают это по-разному. HTTP-прокси, по RFC 9110, отвечает кодом 407, если клиент не представился. Клиент передаёт данные в заголовке Proxy-Authorization, и этот заголовок адресован только ближайшему прокси.</p>
+<p>В SOCKS5 проверка идёт до начала обмена с сайтом. RFC 1928 перечисляет методы проверки, среди них вариант без неё и вариант с логином и паролем. Сам вариант с логином описан в <a href="https://www.rfc-editor.org/rfc/rfc1929.html" rel="nofollow noopener" target="_blank">RFC 1929</a>: имя и пароль занимают от 1 до 255 байт каждый.</p>
+<p>В том же RFC 1929 предупреждают, что пароль идёт открытым текстом. Поэтому стандарт не советует этот способ там, где трафик могут перехватить. Для компании отсюда простое правило: пароль от прокси не должен совпадать с паролями от других систем.</p>
+<h2 id="chto-podderzhivayut-curl-i-python-requests">Что поддерживают curl и Python requests</h2>
+<p>Оба инструмента работают с обоими протоколами, разница в одной строке настройки. В curl протокол задаёт префикс в адресе прокси. По документации curl, адрес без префикса или с <code>http://</code> считается HTTP-прокси, а <code>socks5://</code> и <code>socks5h://</code> включают SOCKS5.</p>
+<p>У curl есть и переменные окружения. <code>http_proxy</code> задаёт прокси для HTTP, <code>HTTPS_PROXY</code> для HTTPS, а <code>ALL_PROXY</code> действует, когда отдельный прокси для протокола не задан. Стандартный порт SOCKS по RFC 1928 равен 1080, и curl по документации подставляет его, если порт не указан.</p>
+<p>В requests прокси передают словарём <code>proxies</code>. HTTP-прокси работает сразу, а для SOCKS документация requests требует поставить дополнение командой <code>python -m pip install 'requests[socks]'</code>. Логин и пароль в обоих случаях пишут прямо в адресе в виде <code>user:pass@host:port</code>. Та же документация предупреждает, что хранить такие пароли в переменных окружения и файлах под контролем версий небезопасно.</p>
+<h2 id="kogda-protokol-ne-vazhen-a-kogda-vazhen">Когда протокол не важен, а когда важен</h2>
+<p>Для веб-задач, где программа открывает HTTPS-сайты, протокол не важен: и HTTP-прокси, и SOCKS5 откроют HTTPS-сайт, а площадка увидит один и тот же IP.</p>
+<p>Как площадка воспринимает адрес, зависит от его типа и сети. Это решают типом прокси, а не протоколом, о чём подробнее в разборе <a href="https://proxyindex.pro/stati/tipy-proksi-dlya-biznesa/">типов прокси для бизнеса</a>.</p>
+<p>Протокол важен в трёх случаях:</p>
+<ul>
+<li>программа работает не по HTTP и не умеет работать с HTTP-прокси, и тогда нужен SOCKS5;</li>
+<li>сайт должен разрешаться в сети прокси, и тогда нужен HTTP-прокси или SOCKS5 со схемой <code>socks5h</code>;</li>
+<li>инструмент умеет только один протокол, и тогда выбор сделан за вас.</li>
+</ul>
+<p>Условный пример: команда собирает цены с 3 маркетплейсов в 5 регионах на Python. Скрипт ходит только на HTTPS-сайты, значит подойдёт любой протокол. Если выбран SOCKS5, в адресе прокси нужна схема <code>socks5h</code>, чтобы адрес площадки определялся в регионе прокси. Подробнее о выборе типа под сбор данных написано в статье <a href="https://proxyindex.pro/stati/proksi-dlya-parsinga/">о прокси для парсинга</a>.</p>
+<h2 id="chto-pokazyvayut-dannye-reytinga-socks5-u-30-iz-30">Что показывают данные рейтинга: SOCKS5 у 30 из 30</h2>
+<p>Протокол SOCKS5 на 28 октября 2026 подтвердили все 30 сервисов рейтинга: прямого «нет» и пропусков нет.</p>
+<p>API управления прокси подтвердили 27 из 30, прямо «нет» не пишет никто, у 3 сервисов на сайте не нашли. Для автоматизации стоит смотреть и на API: через него код управляет прокси без ручной работы.</p>
+<p>В таблице первая десятка рейтинга по данным на 28 октября 2026, в порядке места. Отметка «есть» означает, что условие указано на сайте самого сервиса.</p>
+<div class="tbl-wrap">
+<table>
+<thead>
+<tr>
+<th>Место</th>
+<th>Сервис</th>
+<th>Балл</th>
+<th>SOCKS5</th>
+<th>API управления прокси</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="https://proxyindex.pro/servis/proxy-market/">Proxy.Market</a></td>
+<td>97</td>
+<td>есть</td>
+<td>есть</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="https://proxyindex.pro/servis/mobileproxy-space/">MobileProxy.Space</a></td>
+<td>83</td>
+<td>есть</td>
+<td>есть</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="https://proxyindex.pro/servis/proxeon-net/">Proxeon</a></td>
+<td>83</td>
+<td>есть</td>
+<td>есть</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="https://proxyindex.pro/servis/proxymania-su/">ProxyMania</a></td>
+<td>83</td>
+<td>есть</td>
+<td>есть</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="https://proxyindex.pro/servis/papaproxy-net/">PapaProxy</a></td>
+<td>78</td>
+<td>есть</td>
+<td>есть</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="https://proxyindex.pro/servis/proxy-seller-com/">Proxy-Seller</a></td>
+<td>76</td>
+<td>есть</td>
+<td>есть</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="https://proxyindex.pro/servis/proxy-store-com/">Proxy-Store</a></td>
+<td>76</td>
+<td>есть</td>
+<td>есть</td>
+</tr>
+<tr>
+<td>8</td>
+<td><a href="https://proxyindex.pro/servis/geonix-com/">Geonix</a></td>
+<td>75</td>
+<td>есть</td>
+<td>есть</td>
+</tr>
+<tr>
+<td>9</td>
+<td><a href="https://proxyindex.pro/servis/arendaproxy-ru/">Arendaproxy</a></td>
+<td>72</td>
+<td>есть</td>
+<td>есть</td>
+</tr>
+<tr>
+<td>10</td>
+<td><a href="https://proxyindex.pro/servis/fineproxy-org/">FineProxy</a></td>
+<td>70</td>
+<td>есть</td>
+<td>есть</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Вне десятки API управления прокси на сайте не нашли у трёх сервисов: <a href="https://proxyindex.pro/servis/proxys-world/">Proxys.World</a>, <a href="https://proxyindex.pro/servis/proxywhite-com/">ProxyWhite</a> и <a href="https://proxyindex.pro/servis/getproxy-io/">GetProxy</a>. Это значит, что на их сайтах не нашли ни подтверждения, ни отказа, а не что API у них точно нет. Полный список с фильтрами по условиям есть в общем рейтинге.</p>
+<p>Рейтинг проверяет, написано ли условие на сайте сервиса, и не замеряет скорость или долю успешных запросов. Как засчитываются условия и сколько весит каждое, описано в <a href="https://proxyindex.pro/metodika/">методике рейтинга</a>. Поддержку схемы <code>socks5h</code> и UDP рейтинг отдельно не проверяет, их стоит уточнить в документации сервиса.</p>]]></content:encoded>
+</item>
 <item>
   <title>Прокси с ротацией IP и sticky-сессии: какой режим выбрать</title>
   <link>https://proxyindex.pro/stati/rotaciya-ip-i-sticky-sessii/</link>
