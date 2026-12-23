@@ -261,6 +261,7 @@ table { border-collapse: collapse; width: 100%; }
 .how-grid p { margin: 6px 0 0; font-size: 14.5px; color: var(--ink-2); }
 
 .queue p { color: var(--ink-2); max-width: 900px; }
+.changes ul { list-style: none; padding: 0; margin: 0; max-width: 900px; display: grid; gap: 8px; color: var(--ink-2); }
 .faq { max-width: 900px; margin-bottom: 48px; }
 .qa { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; margin: 10px 0; transition: border-color .25s, box-shadow .25s; }
 .qa:hover { border-color: color-mix(in srgb, var(--accent) 35%, var(--line)); }
