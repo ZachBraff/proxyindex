@@ -2,40 +2,40 @@
 
 > Открытый рейтинг: 30 сервисов, 23 проверяемых условия (документы для юрлиц, гарантии, типы прокси, API, оплата в рублях). Источник фактов — только сайты самих сервисов, со ссылкой и датой. Автор — Сергей, личный проект.
 
-Факты сверены с сайтами сервисов: 2026-10-28
+Факты сверены с сайтами сервисов: 2026-12-23
 
 ## Общий рейтинг (балл из 100)
 
 1. [Proxy.Market](https://proxyindex.pro/servis/proxy-market/) — 97 баллов; счёт для юрлиц + ЭДО
-2. [MobileProxy.Space](https://proxyindex.pro/servis/mobileproxy-space/) — 83 баллов; счёт для юрлиц + ЭДО
+2. [Arendaproxy](https://proxyindex.pro/servis/arendaproxy-ru/) — 84 баллов; счёт для юрлиц + ЭДО
 3. [Proxeon](https://proxyindex.pro/servis/proxeon-net/) — 83 баллов; счёт для юрлиц + ЭДО
 4. [ProxyMania](https://proxyindex.pro/servis/proxymania-su/) — 83 баллов; счёт для юрлиц
-5. [PapaProxy](https://proxyindex.pro/servis/papaproxy-net/) — 78 баллов; счёт для юрлиц + ЭДО
+5. [MobileProxy.Space](https://proxyindex.pro/servis/mobileproxy-space/) — 83 баллов; счёт для юрлиц + ЭДО
 6. [Proxy-Seller](https://proxyindex.pro/servis/proxy-seller-com/) — 76 баллов; счёт для юрлиц
-7. [Proxy-Store](https://proxyindex.pro/servis/proxy-store-com/) — 76 баллов; счёт для юрлиц
-8. [Geonix](https://proxyindex.pro/servis/geonix-com/) — 75 баллов; счёт для юрлиц
-9. [Arendaproxy](https://proxyindex.pro/servis/arendaproxy-ru/) — 72 баллов; счёт для юрлиц + ЭДО
-10. [FineProxy](https://proxyindex.pro/servis/fineproxy-org/) — 70 баллов; счёт для юрлиц + ЭДО
-11. [Proxy-Solutions](https://proxyindex.pro/servis/proxy-solutions-net/) — 68 баллов; счёт для юрлиц
-12. [Proxy-IPv4](https://proxyindex.pro/servis/proxy-ipv4-com/) — 67 баллов; счёт для юрлиц
-13. [ASocks](https://proxyindex.pro/servis/asocks-com/) — 66 баллов; без подтверждённой оплаты по счёту
-14. [GonzoProxy](https://proxyindex.pro/servis/gonzoproxy-com/) — 66 баллов; счёт для юрлиц
-15. [RuCaptcha Proxy](https://proxyindex.pro/servis/rucaptcha-com/) — 65 баллов; без подтверждённой оплаты по счёту
-16. [Froxy](https://proxyindex.pro/servis/froxy-com/) — 64 баллов; без подтверждённой оплаты по счёту
-17. [FloppyData](https://proxyindex.pro/servis/floppydata-com/) — 63 баллов; без подтверждённой оплаты по счёту
-18. [ProxyWing](https://proxyindex.pro/servis/proxywing-com/) — 61 баллов; без подтверждённой оплаты по счёту
-19. [Astroproxy](https://proxyindex.pro/servis/astroproxy-com/) — 60 баллов; без подтверждённой оплаты по счёту
-20. [Proxy Saver](https://proxyindex.pro/servis/proxysaver-com/) — 60 баллов; без подтверждённой оплаты по счёту
-21. [MangoProxy](https://proxyindex.pro/servis/mangoproxy-com/) — 58 баллов; без подтверждённой оплаты по счёту
-22. [Proxys.World](https://proxyindex.pro/servis/proxys-world/) — 58 баллов; без подтверждённой оплаты по счёту
-23. [SX.ORG](https://proxyindex.pro/servis/sx-org/) — 56 баллов; без подтверждённой оплаты по счёту
-24. [Proxys.io](https://proxyindex.pro/servis/proxys-io/) — 55 баллов; без подтверждённой оплаты по счёту
-25. [ProxyLine](https://proxyindex.pro/servis/proxyline-net/) — 51 баллов; счёт для юрлиц
-26. [ProxyWhite](https://proxyindex.pro/servis/proxywhite-com/) — 45 баллов; без подтверждённой оплаты по счёту
-27. [GetProxy](https://proxyindex.pro/servis/getproxy-io/) — 42 баллов; без подтверждённой оплаты по счёту
-28. [SpaceProxy](https://proxyindex.pro/servis/spaceproxy-net/) — 39 баллов; без подтверждённой оплаты по счёту
-29. [Proxyma](https://proxyindex.pro/servis/proxyma-io/) — 37 баллов; без подтверждённой оплаты по счёту
-30. [Proxy6](https://proxyindex.pro/servis/proxy6-net/) — 30 баллов; без подтверждённой оплаты по счёту
+7. [Geonix](https://proxyindex.pro/servis/geonix-com/) — 75 баллов; счёт для юрлиц
+8. [Proxy-Store](https://proxyindex.pro/servis/proxy-store-com/) — 75 баллов; счёт для юрлиц
+9. [GonzoProxy](https://proxyindex.pro/servis/gonzoproxy-com/) — 72 баллов; счёт для юрлиц
+10. [PapaProxy](https://proxyindex.pro/servis/papaproxy-net/) — 71 баллов; счёт для юрлиц + ЭДО
+11. [Node Proxy](https://proxyindex.pro/servis/node-proxy-com/) — 71 баллов; счёт для юрлиц + ЭДО
+12. [ShopProxy](https://proxyindex.pro/servis/shopproxy-net/) — 71 баллов; счёт для юрлиц + ЭДО
+13. [Proxy-Solutions](https://proxyindex.pro/servis/proxy-solutions-net/) — 68 баллов; счёт для юрлиц
+14. [Proxy-IPv4](https://proxyindex.pro/servis/proxy-ipv4-com/) — 67 баллов; счёт для юрлиц
+15. [CyberYozh](https://proxyindex.pro/servis/cyberyozh-com/) — 66 баллов; без подтверждённой оплаты по счёту
+16. [RuCaptcha Proxy](https://proxyindex.pro/servis/rucaptcha-com/) — 65 баллов; без подтверждённой оплаты по счёту
+17. [Froxy](https://proxyindex.pro/servis/froxy-com/) — 64 баллов; без подтверждённой оплаты по счёту
+18. [FloppyData](https://proxyindex.pro/servis/floppydata-com/) — 63 баллов; без подтверждённой оплаты по счёту
+19. [MangoProxy](https://proxyindex.pro/servis/mangoproxy-com/) — 62 баллов; без подтверждённой оплаты по счёту
+20. [ASocks](https://proxyindex.pro/servis/asocks-com/) — 62 баллов; без подтверждённой оплаты по счёту
+21. [SX.ORG](https://proxyindex.pro/servis/sx-org/) — 62 баллов; без подтверждённой оплаты по счёту
+22. [ProxyWing](https://proxyindex.pro/servis/proxywing-com/) — 61 баллов; без подтверждённой оплаты по счёту
+23. [PSB Proxy](https://proxyindex.pro/servis/psbproxy-io/) — 61 баллов; без подтверждённой оплаты по счёту
+24. [FineProxy](https://proxyindex.pro/servis/fineproxy-org/) — 61 баллов; счёт для юрлиц + ЭДО
+25. [Proxys.World](https://proxyindex.pro/servis/proxys-world/) — 60 баллов; без подтверждённой оплаты по счёту
+26. [Proxys.io](https://proxyindex.pro/servis/proxys-io/) — 57 баллов; без подтверждённой оплаты по счёту
+27. [ProxyLine](https://proxyindex.pro/servis/proxyline-net/) — 55 баллов; счёт для юрлиц
+28. [Astroproxy](https://proxyindex.pro/servis/astroproxy-com/) — 53 баллов; без подтверждённой оплаты по счёту
+29. [GetProxy](https://proxyindex.pro/servis/getproxy-io/) — 47 баллов; без подтверждённой оплаты по счёту
+30. [ProxyWhite](https://proxyindex.pro/servis/proxywhite-com/) — 45 баллов; без подтверждённой оплаты по счёту
 
 ## Рейтинги по типам
 
